@@ -213,8 +213,8 @@
           "id": "e_1796574183600",
           "type": "SUB",
           "minute": 67,
-          "playerId": "p_1794437744367",
-          "subOutId": "p4",
+          "playerId": "p4",
+          "subOutId": "p_1794437744367",
           "detail": ""
         },
         {
